@@ -65,8 +65,7 @@ The site opens on `http://localhost:3000`. The frontend calls the API at `http:/
 | `COOKIE_EXPIRES_TIME` | Login cookie lifetime in days |
 | `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | Image storage |
 | `STRIPE_SECRET_KEY`, `STRIPE_API_KEY` | Stripe secret and publishable keys |
-
-The Gmail account for password reset emails is set in `backend/utils/sendEmail.js` and has to be replaced with your own.
+| `SMTP_EMAIL`, `SMTP_PASSWORD` | Gmail account that sends password reset emails |
 
 ## Status and limitations
 
